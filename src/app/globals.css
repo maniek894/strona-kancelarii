@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #101c2c;
+  --color-navy-soft: #1a2940;
+  --color-graphite: #202329;
+  --color-ivory: #f7f5f0;
+  --color-ivory-deep: #efece4;
+  --color-gold: #b49a65;
+  --color-ink: #55565a;
+  --color-line: #ddd8cc;
+  --font-serif: var(--font-cormorant), "Times New Roman", serif;
+  --font-sans: var(--font-inter), "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background: var(--color-ivory);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+}
+
+body::before {
+  content: "";
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  opacity: 0.045;
+  background-image: url("/grain.svg");
+  background-size: 180px 180px;
+  mix-blend-mode: multiply;
+}
+
+::selection {
+  background: #101c2c;
+  color: #f7f5f0;
+}
+
+:focus-visible {
+  outline: 2px solid #101c2c;
+  outline-offset: 3px;
+}
+
+[id] {
+  scroll-margin-top: 6rem;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: 1rem;
+  z-index: 80;
+  transform: translateY(-160%);
+  background: #101c2c;
+  color: #f7f5f0;
+  padding: 0.75rem 1rem;
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+.reveal-prepare {
+  opacity: 0;
+  transform: translateY(14px);
+}
+
+.reveal-prepare.is-in {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 700ms ease,
+    transform 700ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-prepare,
+  .reveal-prepare.is-in {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+.legal h2 {
+  margin-top: 2.5rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  line-height: 1.15;
+  font-weight: 500;
+  color: #101c2c;
+}
+
+.legal h3 {
+  margin-top: 1.5rem;
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  line-height: 1.25;
+  font-weight: 500;
+  color: #101c2c;
+}
+
+.legal p,
+.legal li {
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+.legal ul,
+.legal ol {
+  margin-top: 0.85rem;
+  padding-left: 1.15rem;
+}
+
+.legal ul {
+  list-style: disc;
+}
+
+.legal ol {
+  list-style: decimal;
+}
+
+.legal li + li {
+  margin-top: 0.4rem;
+}
+
+.legal a {
+  color: #101c2c;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+html[data-consent="set"] .cookie-banner:not(.is-forced) {
+  display: none;
+}

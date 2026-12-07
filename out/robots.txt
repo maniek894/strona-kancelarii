@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://kancelariaspecjalska.pl
+Sitemap: https://kancelariaspecjalska.pl/sitemap.xml

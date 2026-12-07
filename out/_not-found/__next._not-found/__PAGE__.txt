@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/3qfy96eoyh-ek.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:"/_next/static/chunks/3m512c5jwhiqc.js"
+b:I[22016,["$a"],""]
+c:I[97367,["$3"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$3"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3"],"$12"]
+14:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"mx-auto flex w-full max-w-3xl flex-col px-5 py-24 md:px-8 md:py-32","children":[["$","p",null,{"className":"text-[0.72rem] uppercase tracking-[0.18em] text-ink","children":"404"}],["$","h1",null,{"className":"mt-4 font-serif text-5xl text-navy md:text-6xl","children":"Nie znaleziono strony."}],["$","p",null,{"className":"mt-6 max-w-xl leading-relaxed","children":"Ten adres nie prowadzi do podstrony kancelarii. Można wrócić na początek albo przejść do kontaktu."}],["$","div",null,{"className":"mt-8 flex flex-col gap-3 sm:flex-row","children":[["$","$Lb",null,{"href":"/","className":"inline-flex min-h-12 items-center justify-center bg-navy px-6 text-[0.75rem] uppercase tracking-[0.16em] text-ivory","children":"Strona główna"}],["$","$Lb",null,{"href":"/kontakt","className":"inline-flex min-h-12 items-center justify-center border border-navy px-6 text-[0.75rem] uppercase tracking-[0.16em] text-navy","children":"Kontakt"}]]}]]}],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$8"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#101C2C"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kancelaria Radcy Prawnego Oliwia Specjalska"}],["$","meta","1",{"name":"description","content":"Kancelaria radcy prawnego Oliwii Specjalskiej. Pomoc w prawie administracyjnym, prawie pracy, prawie medycznym i prawie cywilnym. Konsultacje stacjonarne i zdalne."}],["$","meta","2",{"name":"application-name","content":"Kancelaria Radcy Prawnego Oliwia Specjalska"}],["$","meta","3",{"name":"author","content":"Oliwia Specjalska"}],["$","meta","4",{"name":"creator","content":"Oliwia Specjalska"}],["$","meta","5",{"name":"publisher","content":"Kancelaria Radcy Prawnego Oliwia Specjalska"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","meta","7",{"name":"category","content":"usługi prawne"}],["$","link","8",{"rel":"canonical","href":"https://kancelariaspecjalska.pl/"}],["$","meta","9",{"name":"format-detection","content":"telephone=no, address=no, email=no"}],["$","meta","10",{"property":"og:title","content":"Kancelaria Radcy Prawnego Oliwia Specjalska"}],["$","meta","11",{"property":"og:description","content":"Kancelaria radcy prawnego Oliwii Specjalskiej. Pomoc w prawie administracyjnym, prawie pracy, prawie medycznym i prawie cywilnym. Konsultacje stacjonarne i zdalne."}],["$","meta","12",{"property":"og:url","content":"https://kancelariaspecjalska.pl/"}],["$","meta","13",{"property":"og:site_name","content":"Kancelaria Radcy Prawnego Oliwia Specjalska"}],["$","meta","14",{"property":"og:locale","content":"pl_PL"}],["$","meta","15",{"property":"og:image","content":"https://kancelariaspecjalska.pl/opengraph-image?43d81c8a955ab635"}],["$","meta","16",{"property":"og:image:type","content":"image/png"}],["$","meta","17",{"property":"og:image:width","content":"1200"}],["$","meta","18",{"property":"og:image:height","content":"630"}],["$","meta","19",{"property":"og:image:alt","content":"Kancelaria Radcy Prawnego Oliwia Specjalska"}],["$","meta","20",{"property":"og:type","content":"website"}],["$","meta","21",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","22",{"name":"twitter:title","content":"Kancelaria Radcy Prawnego Oliwia Specjalska"}],["$","meta","23",{"name":"twitter:description","content":"Kancelaria radcy prawnego Oliwii Specjalskiej. Pomoc w prawie administracyjnym, prawie pracy, prawie medycznym i prawie cywilnym. Konsultacje stacjonarne i zdalne."}],["$","meta","24",{"name":"twitter:image","content":"https://kancelariaspecjalska.pl/opengraph-image?43d81c8a955ab635"}],["$","meta","25",{"name":"twitter:image:alt","content":"Kancelaria Radcy Prawnego Oliwia Specjalska"}],["$","meta","26",{"name":"twitter:image:type","content":"image/png"}],["$","meta","27",{"name":"twitter:image:width","content":"1200"}],["$","meta","28",{"name":"twitter:image:height","content":"630"}],["$","link","29",{"rel":"icon","href":"/icon.svg?icon.24jgiz6gk6_t6.svg","sizes":"any","type":"image/svg+xml"}],["$","$L14","30",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$8"}},"a":"$@16","u":"$@17","b":"NNQ3XxctNw1R2Y31W9K8W"}
+e:null
+17:true
+8:300
+8:C
+16:0
+6:"$undefined"
+15:"$undefined"
+f:"$undefined"
